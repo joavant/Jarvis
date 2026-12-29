@@ -110,3 +110,17 @@ python3 importmeteo.py
 
 - La météo est limitée aux 5 prochains jours (limite de l'API gratuite). Le cache `meteo.csv` est vidé au premier lancement de chaque jour.
 - Un minuteur et un rappel portant le même libellé s'écrasent mutuellement.
+
+
+<!-- gitskins:architecture -->
+### How [Jarvis](https://github.com/joavant/Jarvis) works
+
+J.A.R.V.I.S.
+
+<a href="https://github.com/joavant/Jarvis"><picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://www.gitskins.com/api/repo-diagram/image?owner=joavant&amp;repo=Jarvis&amp;theme=dark&amp;v=1798549596027">
+  <img alt="Architecture diagram of joavant/Jarvis" src="https://www.gitskins.com/api/repo-diagram/image?owner=joavant&amp;repo=Jarvis&amp;theme=light&amp;v=1798549596027">
+</picture></a>
+
+<sub>Drawn from the code by <a href="https://www.gitskins.com">GitSkins</a></sub>
+<!-- /gitskins:architecture -->
